@@ -10,3 +10,5 @@ websockets>=12.0
 flask>=3.0.0
 feedparser>=6.0.11
 apscheduler>=3.10.4
+yfinance>=0.2.40
+anthropic>=0.40.0

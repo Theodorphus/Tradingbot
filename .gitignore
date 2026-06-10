@@ -1,5 +1,5 @@
-# Data cache
-data/cache/
+# Data cache + runtime state (paper portfolio, outcomes, alert feed/dedupe)
+data/
 
 # Python
 __pycache__/
